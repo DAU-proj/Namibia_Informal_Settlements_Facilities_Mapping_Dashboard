@@ -1,0 +1,20 @@
+
+body{margin:0;font-family:Arial;background:#eaf6fd}
+header{background:#38b6f5;color:white;padding:10px}
+.container{display:flex;height:90vh}
+aside{width:300px;padding:10px;background:#f0f8ff;overflow:auto}
+#map{flex:1}
+
+.legend-item{
+ display:flex;
+ align-items:center;
+ margin-bottom:6px;
+ font-size:13px;
+}
+
+.legend-color{
+ width:14px;
+ height:14px;
+ margin-right:6px;
+ border-radius:3px;
+}
